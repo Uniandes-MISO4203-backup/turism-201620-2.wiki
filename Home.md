@@ -17,4 +17,4 @@
 1. No llegar tarde a clase
 2. Asistir a las reuniones pactadas
 3. Estar pendiente de las comunicaciones del grupo y participar.
-4. Se definen reuniones Los días Miércoles para la asignación y distribución de tareas (no mas de media hora) y los días Domingo para el seguimiento de las actividades.
+4. Se definen reuniones los días Miércoles para la asignación y distribución de tareas (no mas de media hora) y los días Domingo para el seguimiento de las actividades.
