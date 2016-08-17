@@ -5,9 +5,10 @@
 |Nombre                     | Login uniandes      |Rol    |
 |---------------------------|---------------------|-------|
 |Andres Felipe Osorio       |afosorio10           |       |
-|Franz Sebastian Gamba      |fsgamba10            |
-|Martin Albarracin          |
-|Juan Diego Cepeda Mosquera |
+|Franz Sebastian Gamba      |fsgamba10            |       |
+|Martin Edgar Albarracin    |mealbarracin10       |       |
+|Juan Diego Cepeda          |jdcepeda             |       |
+|Felix Eduardo Ruiz         |feruizruiz           |       |
 
 # Reglas de Funcionamiento del Grupo
 
