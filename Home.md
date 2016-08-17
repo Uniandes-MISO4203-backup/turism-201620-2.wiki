@@ -2,9 +2,12 @@
 ## Grupo: 
 ## Integrantes
 
-|Nombre| Login uniandes |Rol |
-|------|-----------|-------|
-|      |           |       |
+|Nombre                     | Login uniandes      |Rol    |
+|---------------------------|---------------------|-------|
+|Andres Felipe Osorio       |afosorio10           |       |
+|Franz Sebastian Gamba      |fsgamba10            |
+|Martin Albarracin          |
+|Juan Diego Cepeda Mosquera |
 
 # Reglas de Funcionamiento del Grupo
 
