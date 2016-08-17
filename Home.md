@@ -4,7 +4,7 @@
 
 |Nombre|Login uniandes|Rol|
 |------|--------------|---|
-|Andres Felipe Osorio|afosorio10|       |
+|Andres Felipe Osorio|afosorio10|Lider|
 |Franz Sebastian Gamba|fsgamba10|       |
 |Martin Edgar Albarracin|mealbarracin10|       |
 |Felix Eduardo Ruiz|feruizruiz|       |
