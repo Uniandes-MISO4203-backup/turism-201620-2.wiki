@@ -12,7 +12,7 @@
 
 1. Transmisión de conocimiento de las personas más experimentadas para llenar los vacíos en el manejo de las herramientas del proyecto.
 
-2. Auto aprendizaje de las herramientas para aumentar la eficiencia el grupo.
+2. Auto aprendizaje de las herramientas para aumentar la eficiencia del grupo.
 
 3. Socializar con todos los integrantes del grupo los requerimientos a desarrollar y validar que la solución definida cumpla con todos criterios definidos por el cliente. 
 
