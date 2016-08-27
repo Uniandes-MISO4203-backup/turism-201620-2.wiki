@@ -1,1 +1,3 @@
-Arquitectura del proyecto
+## Vista funcional
+
+### Diagrama de componentes
