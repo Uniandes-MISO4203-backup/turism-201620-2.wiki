@@ -2,4 +2,4 @@
 
 ### Diagrama de componentes
 
-![](https://drive.google.com/file/d/0Bw-ONl1wzoHrYXlmTlkzNXJZWTQ/view?usp=sharing)
+![](https://drive.google.com/open?id=0Bw-ONl1wzoHrYXlmTlkzNXJZWTQ)
