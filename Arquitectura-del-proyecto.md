@@ -15,3 +15,7 @@
 ### Diagrama de paquetes
 
 ![](https://docs.google.com/drawings/d/1yxyqSEzshqti-qt2BhPAT1ck7QzkAh_P793_kURMFXM/pub?w=960&h=720)
+
+## Vista de información
+
+### Diagrama de clases
