@@ -17,3 +17,8 @@
 |R013 Add items to wishList|Implementado |  | |
 |R014 Delete items to wishList|Implementado |  | |
 |R015 Get wishList|Implementado |  | |
+|R016 |Implementado | Sebastian | |
+|R017 |Implementado | Andres| |
+|R018 |Implementado | Juan | |
+|R019 |Implementado | Felix | |
+|R020 |Implementado | Martin | |
