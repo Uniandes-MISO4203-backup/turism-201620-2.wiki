@@ -14,7 +14,7 @@
 |R010 Delete category|Implementado | Martin | |
 |R011 View detailcategory|Implementado | Martin | |
 |R012 Edit category|Implementado | Martin | |
-|R013 Add items to wishList|Implementado | Martin | |
+|R013 Add items to wishList|Implementado | Andres | |
 |R014 Delete items to wishList|Implementado | Andres | |
 |R015 Get wishList|Implementado | Andres | |
 |R016 |Implementado | Sebastian | |
