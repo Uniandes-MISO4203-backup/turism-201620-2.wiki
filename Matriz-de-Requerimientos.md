@@ -14,9 +14,9 @@
 |R010 Delete category|Implementado | Martin | |
 |R011 View detailcategory|Implementado | Martin | |
 |R012 Edit category|Implementado | Martin | |
-|R013 Add items to wishList|Implementado | Andres |No se encuentra implementada la opción de lista de deseos |2016/08/28
-|R014 Delete items to wishList|Implementado | Andres |No se encuentra implementada la opción de lista de deseos |2016/08/28
-|R015 Get wishList|Implementado | Andres |No se encuentra implementada la opción de lista de deseos |2016/08/28
+|R013 Add items to wishList|Implementado | Andres | |2016/08/28
+|R014 Delete items to wishList|Implementado | Andres | |2016/08/28
+|R015 Get wishList|Implementado | Andres | |2016/08/28
 |R016 |Implementado | Sebastian | |
 |R017 Add number phone to Agency|Implementado | Andres|Se añade campo numberPhone a la entidad Agency |2016/08/28
 |R018 |Implementado | Juan | |
