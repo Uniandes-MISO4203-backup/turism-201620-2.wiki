@@ -2,9 +2,9 @@
 
 |Req |Estado | Revisado por| Comentarios | Fecha|
 |---------|--------|------------|------|------|
-|R001 Login|Implementado|  |  | |
-|R002 Create an account|Implementado |  | |
-|R003 View agency profile|Implementado |  | |
+|R001 Login|Implementado| Sebastian |  | |
+|R002 Create an account|Implementado | Sebastian | |
+|R003 View agency profile|Implementado | Sebastian | |
 |R004 Edit agency profile|Implementado |  | |
 |R005 Create trip|Implementado |  | |
 |R006 Edit trip|Implementado |  | |
