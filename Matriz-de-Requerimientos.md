@@ -18,7 +18,7 @@
 |R014 Delete items to wishList|Implementado | Andres | |
 |R015 Get wishList|Implementado | Andres | |
 |R016 |Implementado | Sebastian | |
-|R017 Add number phone to Agency|Implementado | Andres|Se añade campo a la entidad Agency |2016/08/28
+|R017 Add number phone to Agency|Implementado | Andres|Se añade campo numberPhone a la entidad Agency |2016/08/28
 |R018 |Implementado | Juan | |
 |R019 |Implementado | Felix | |
 |R020 |Implementado | Martin | |
