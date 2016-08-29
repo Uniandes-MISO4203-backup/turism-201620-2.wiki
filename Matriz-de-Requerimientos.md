@@ -5,18 +5,18 @@
 |R001 Login|Implementado| Sebastian |  | |
 |R002 Create an account|Implementado | Sebastian | |
 |R003 View agency profile|Implementado | Sebastian | |
-|R004 Edit agency profile|Implementado |  | |
-|R005 Create trip|Implementado |  | |
-|R006 Edit trip|Implementado |  | |
-|R007 Delete trip|Implementado |  | |
-|R008 View detail trip|Implementado |  | |
-|R009 Create category|Implementado |  | |
-|R010 Delete category|Implementado |  | |
-|R011 View detailcategory|Implementado |  | |
-|R012 Edit category|Implementado |  | |
-|R013 Add items to wishList|Implementado |  | |
-|R014 Delete items to wishList|Implementado |  | |
-|R015 Get wishList|Implementado |  | |
+|R004 Edit agency profile|Implementado | Felix | |
+|R005 Create trip|Implementado | Felix | |
+|R006 Edit trip|Implementado | Felix | |
+|R007 Delete trip|Implementado | Juan | |
+|R008 View detail trip|Implementado | Juan | |
+|R009 Create category|Implementado | Juan | |
+|R010 Delete category|Implementado | Martin | |
+|R011 View detailcategory|Implementado | Martin | |
+|R012 Edit category|Implementado | Martin | |
+|R013 Add items to wishList|Implementado | Martin | |
+|R014 Delete items to wishList|Implementado | Andres | |
+|R015 Get wishList|Implementado | Andres | |
 |R016 |Implementado | Sebastian | |
 |R017 |Implementado | Andres| |
 |R018 |Implementado | Juan | |
