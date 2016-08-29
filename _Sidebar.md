@@ -6,3 +6,5 @@
    * [Casos de Uso](Casos de Uso)
    * [Matriz Req](Matriz de Requerimientos)
    * [Riegos Iniciales](Riesgos Iniciales)
+   * [Análisis SonarQube V1.0](SonarQube V1.0)
+   * [Análisis SonarQube V2.0](SonarQube V2.0)
