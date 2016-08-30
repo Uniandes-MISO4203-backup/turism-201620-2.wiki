@@ -2,9 +2,9 @@
 
 |Req |Estado | Revisado por| Comentarios | Fecha|
 |---------|--------|------------|------|------|
-|R001 Login|Implementado| Sebastian |  | |
-|R002 Create an account|Implementado | Sebastian | |
-|R003 View agency profile|Implementado | Sebastian | |
+|R001 Login|Implementado| Sebastian | Prueba Satisfactoria | 2016/08/29
+|R002 Create an account|Implementado | Sebastian | Prueba Satisfactoria | 2016/08/29
+|R003 View agency profile|Implementado | Sebastian | Prueba Satisfactoria | 2016/08/29
 |R004 Edit agency profile|Implementado | Felix | |
 |R005 Create trip|Implementado | Felix | |
 |R006 Edit trip|Implementado | Felix | |
