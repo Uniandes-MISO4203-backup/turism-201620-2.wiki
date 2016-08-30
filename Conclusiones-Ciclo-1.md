@@ -8,4 +8,4 @@
 
 3. Herramientas como Travis y SonarQube ayudan a mantener unos estándares de calidad sobre el código de la aplicación.
 
-4. Definir detalladamente la arquitectura de la aplicación, ayuda a tener una visión más clara de las funcionalidades existentes y que estas sean fácile de mantener.
+4. Definir detalladamente la arquitectura de la aplicación, ayuda a tener una visión más clara de las funcionalidades existentes y que estas sean fáciles de mantener.
