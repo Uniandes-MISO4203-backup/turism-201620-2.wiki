@@ -8,10 +8,10 @@
 |R004 Edit agency profile|Implementado | Felix | |
 |R005 Create trip|Implementado | Felix | |
 |R006 Edit trip|Implementado | Felix | |
-|R007 Delete trip|Implementado | Juan | |
+|R007 Delete trip|Implementado | Juan |Prueba Satisfactoria|2016/08/28
 |R008 View detail trip|Implementado | Juan |Prueba Satisfactoria|2016/08/28
 |R009 Create category|Implementado | Juan |Prueba Satisfactoria|2016/08/28
-|R010 Delete category|Implementado | Martin |Prueba Satisfactoria|2016/08/28
+|R010 Delete category|Implementado | Martin | |
 |R011 View detailcategory|Implementado | Martin | |
 |R012 Edit category|Implementado | Martin | |
 |R013 Add items to wishList|Implementado | Andres |Prueba Satisfactoria |2016/08/28
