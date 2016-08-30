@@ -1,6 +1,6 @@
 ## Grupo: WalkersDevelop
 
-## Riesgos Iniciales
+## Riesgos Generales del Proyecto
 
 1. Si se realiza el cambio de alguno de los integrantes, entonces se presentarán nuevamente problemas de disponibilidad y de entendimiento en el grupo. 
 
