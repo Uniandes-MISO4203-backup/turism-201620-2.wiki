@@ -19,6 +19,6 @@
 |R015 Get wishList|Implementado | Andres |Prueba Satisfactoria  |2016/08/28
 |R016 |Implementado | Sebastian | |
 |R017 Add number phone to Agency|Implementado | Andres|Se añade campo numberPhone a la entidad Agency |2016/08/28
-|R018 |Implementado | Juan | |
+|R018 Add address field to Client module and entity |Implementado | Juan |Adición del nuevo campo 'Address' a los fields del modulo Client y al Entity|2016/08/26
 |R019 |Implementado | Felix | |
 |R020 |Implementado | Martin | |
