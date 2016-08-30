@@ -20,5 +20,5 @@
 |R016 Add search form for client items |Implementado | Sebastian | Se crea formulario para búsqueda de items | 2016/08/29
 |R017 Add number phone to Agency|Implementado | Andres|Se añade campo numberPhone a la entidad Agency |2016/08/28
 |R018 Add address field to Client module and entity |Implementado | Juan |Adición del nuevo campo 'Address' a los fields del modulo Client y al Entity|2016/08/26
-|R019 |Implementado | Felix | |
+|R019 New Entity Comments |Implementado | Felix | Se  implemento modulos y vistas , modelo y servicios. Despliega sin problemas, La duncionalidad add  presenta un  un error |
 |R020 Add expiration date field to Product module and entity|Implementado | Martin| Se adiciona campo fecha de expiración a la entidad producto |2016/08/29 |
