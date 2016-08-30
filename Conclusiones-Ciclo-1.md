@@ -11,3 +11,5 @@
 4. Definir detalladamente la arquitectura de la aplicación, ayuda a tener una visión más clara de las funcionalidades existentes y que estas sean fáciles de mantener.
 
 5. El uso de Teamwork brinda una facilidad para llevar el seguimiento de las tareas realizadas y adminirar mejor los tiempos del equipo de trabajo.
+
+6. Desde el inicio del ciclo se planteó una metodología de trabajo que permitió un buen acople de los integrantes del equipo, donde se percibe una comunicación activa y predisposición para solucionar los problemas presentados en el desarrollo de las actividades.
