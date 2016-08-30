@@ -8,7 +8,7 @@ A continuación, se presenta el resultado del análisis realizado sobre el códi
 1. R016 Add search form for client items.
 2. R017 Add number phone to Agency.
 3. R018 Add address field to Client module and entity.
-4. R019 
+4. R019 New Entity Comments
 5. R020 Add expiration date field to Product module and entity.
 
 ### Mantenibilidad:
