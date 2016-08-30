@@ -13,7 +13,7 @@
 |R009 Create category|Implementado | Juan |Prueba Satisfactoria|2016/08/28
 |R010 Delete category|Implementado | Martin |Prueba Satisfactoria|2016/08/29
 |R011 View detailcategory|Implementado | Martin |Prueba Satisfactoria|2016/08/29
-|R012 Edit category|Implementado | Martin | |
+|R012 Edit category|Implementado | Martin |Prueba Satisfactoria|2016/08/29
 |R013 Add items to wishList|Implementado | Andres |Prueba Satisfactoria |2016/08/28
 |R014 Delete items to wishList|Implementado | Andres |Al grupo de usuario 'Cliente' no le permite realizar esta opción |2016/08/28
 |R015 Get wishList|Implementado | Andres |Prueba Satisfactoria  |2016/08/28
