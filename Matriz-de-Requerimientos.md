@@ -17,7 +17,7 @@
 |R013 Add items to wishList|Implementado | Andres |Prueba Satisfactoria |2016/08/28
 |R014 Delete items to wishList|Implementado | Andres |Al grupo de usuario 'Cliente' no le permite realizar esta opción |2016/08/28
 |R015 Get wishList|Implementado | Andres |Prueba Satisfactoria  |2016/08/28
-|R016 |Implementado | Sebastian | |
+|R016 Add search form for client items |Implementado | Sebastian | Se crea formulario para búsqueda de items | 2016/08/29
 |R017 Add number phone to Agency|Implementado | Andres|Se añade campo numberPhone a la entidad Agency |2016/08/28
 |R018 Add address field to Client module and entity |Implementado | Juan |Adición del nuevo campo 'Address' a los fields del modulo Client y al Entity|2016/08/26
 |R019 |Implementado | Felix | |
