@@ -21,4 +21,4 @@
 |R017 Add number phone to Agency|Implementado | Andres|Se añade campo numberPhone a la entidad Agency |2016/08/28
 |R018 Add address field to Client module and entity |Implementado | Juan |Adición del nuevo campo 'Address' a los fields del modulo Client y al Entity|2016/08/26
 |R019 |Implementado | Felix | |
-|R020 |Implementado | Martin | |
+|R020 Add expiration date field to Product module and entity|Implementado | Se añade campo fecha de expiración a la entidad producto |2016/08/29 |
