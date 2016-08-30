@@ -3,8 +3,8 @@
 |Id caso de uso:| R018 |
 |Nombre caso de uso:| Add address field to Client module and entity |
 |Autor: | Juan Diego Cepeda Mosquera |
-|Actor:| Agency |
-|Resumen:| El actor puede ingresar el número telefónico en su perfil |
+|Actor:|  |
+|Resumen:| El actor puede crear un nuevo cliente dando su nombre y su dirección de residencia |
 |Precondición: | El usuario debe estar autenticado en la aplicación |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. EL usuario selecciona la opción de _Profile_ del menú principal de la aplicación. |
