@@ -8,6 +8,6 @@
 |Precondición: | El usuario debe estar autenticado en la aplicación |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. EL usuario selecciona la opción de Product del menú principal de la aplicación. |
-|                        | 3. El usuario puede editar los campos de su perfil en la aplicación e ingresar la fecha de vencimiento. |
+|                        | 3. El usuario puede editar los campos de el producto en la aplicación e ingresar la fecha de vencimiento. |
 |Postcondición:| Se puede ver el detalle del producto con el nuevo campo adicionado|
 |Caminos de excepción: | 
