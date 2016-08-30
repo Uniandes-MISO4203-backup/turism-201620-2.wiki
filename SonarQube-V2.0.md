@@ -23,7 +23,7 @@ Se tiene un aumento en las funciones con complejidad 1 y las demás se mantienen
 Para la nueva versión se tiene un aumento en líneas de código de la aplicación que pasó de 4643 a 5461. Para lo anterior, se tiene una disminución del 0.9% en la documentación del código fuente y una reducción del 0.3% en los comentarios.
 
 ### Duplicaciones:
-Se disminuye el porcentaje de duplicaciones dentro del código de la aplicación, pasando el 8.8% al 8.1%.
+Se disminuye el porcentaje de duplicaciones dentro del código de la aplicación, pasando del 8.8% al 8.1%.
 
 
 ### Deuda Técnica en el Tiempo:
