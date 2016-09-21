@@ -15,5 +15,6 @@
 * [R013 Add items to wishList](R013 Add items to wishList)
 * [R014 Delete items to wishList](R014 Delete items to wishList)
 * [R015 Get wishList](R015 Get wishList)
-* [R016 Create Commenty ](R016 Creaty Commenty)
+* [R016 Create Commentary ](R016 Creaty Commentary)
+* [R016 Edit Commentary ](R016 Edit Commentary)
 
