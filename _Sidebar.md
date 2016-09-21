@@ -14,4 +14,4 @@
 ## Ciclo 2
    * [Matriz Req](Requerimientos Ciclo 2)
    * [Casos de Uso](Casos de Uso Ciclo 2)
-   * [Arquitectura del Proyecto](Arquitectura del Proyecto Ciclo 2)
+   * [Arquitectura del proyecto](Arquitectura del Proyecto Ciclo 2)
