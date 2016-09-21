@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R015 |
+|Id caso de uso:| R017 |
 |Nombre caso de uso:| Get wishList |
 |Autor: | MISO 4203 |
 |Actor:| Client|
