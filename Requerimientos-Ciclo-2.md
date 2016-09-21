@@ -6,5 +6,5 @@
 |Rq 22 |Felix|Martin|Colocar calificacion a los comentarios, relacionarlos con un viaje , realizar metodo de busqueda|----|----|----|----|
 |Rq 23 |Martin|Andres|El sistema debe ofrecer al comprador la opción de pagar la compra y seleccionar los medios de pago de la misma.|----|----|----|----|
 |Rq 24 |Andres|Sebastian|Preguntas frecuentes|SI|NO|SI|----|
-|Rq 25 |Sebastian|Juan|El sistema debe ofrecer al usuario con el rol de administrador el servicio de ver los usuarios registrados en la aplicación y sus roles.|SI|NO|SI| ---|
+|Rq 25 |Sebastian|Juan|El sistema debe ofrecer al usuario con el rol de administrador el servicio de ver los usuarios registrados en la aplicación y sus roles.|SI|NO|SI|Se requiere para que el usuario Administrador pueda llevar control de los usuarios registrados en la aplicación según sus perfiles|
 
