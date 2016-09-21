@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R018 |
+|Id caso de uso:| R019 |
 |Nombre caso de uso:| Add Enttiy Commentary |
 |Autor: | Felix Ruiz |
 |Actor:| Client |
