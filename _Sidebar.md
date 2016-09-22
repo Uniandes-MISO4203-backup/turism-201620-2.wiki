@@ -16,4 +16,7 @@
    * [Casos de Uso](Casos de Uso Ciclo 2)
    * [Arquitectura del proyecto](Arquitectura del Proyecto Ciclo 2)
    * [Riesgos Proyecto - Ciclo 2](Riesgos Proyecto - Ciclo 2)
+   * [Reflexión estrella de mar - Andrés](Reflexión estrella de mar - Andres - Ciclo 2)
+   * [Reflexión estrella de mar - Grupo](Reflexión estrella de mar - Grupo - Ciclo 2)
+   * [Plan de Mejora](Plan de Mejora - Ciclo 2)
    * [Conclusiones Ciclo 2](Conclusiones Ciclo 2)
