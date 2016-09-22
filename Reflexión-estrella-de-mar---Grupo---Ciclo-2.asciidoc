@@ -1,0 +1,35 @@
+## Grupo: WalkersDevelop
+
+## Reflexión Estrella de Mar - Grupo 
+
+### Empezar a Hacer:
+
+1. Registrar las tareas del equipo desde el inicio del ciclo.
+2. Registrar cada integrante el tiempo del trabajo realizado en Teamwork de forma continua.
+3. Crear las ramas de los requerimientos en el repositorio desde el incio del ciclo.
+4. Crear los pull request para cada requerimiento para realizar la revisión en pares.
+
+### Más de:
+
+1. Mejorar la documentación de la wiki.
+2. Apoyo entre los integrantes del grupo.
+3. Realizar la planeación en grupo de las tareas del ciclo.
+
+### Seguir Haciendo:
+
+1. Seguir con las reuniones semanales para el seguimiento de las tareas.
+2. Seguir con la entrega de las tareas asignadas.
+3. Seguir validando los problemas bloqueantes entre los integrantes para buscar soluciones.
+4. Seguir con la colaboración entre los integrantes con el manejo de las herramientas tecnológicas.
+
+### Menos de:
+
+1. Desarrollar las tareas fuera de los tiempos establecidos.
+2. Descuidar el registro de las tareas realizadas en Teamwork.
+3. 
+
+### Dejar de Hacer:
+
+1. Subir cambios que generen problemas en Travis.
+2. Subir cambios que disminuyan los indicadores de calidad de la aplicación.
+3. Realizar commits en la rama master sin su previa revisión por medio de pull request.
