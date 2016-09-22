@@ -1,0 +1,15 @@
+## Grupo: WalkersDevelop
+
+## Conclusiones Ciclo 2
+
+1. Herramientas como Travis y SonarQube ayudan a mantener unos estándares de calidad sobre el código de la aplicación.
+
+4. Definir detalladamente la arquitectura de la aplicación, ayuda a tener una visión más clara de las funcionalidades existentes y que estas sean fáciles de mantener.
+
+5. El uso de Teamwork brinda una facilidad para llevar el seguimiento de las tareas realizadas y administrar mejor los tiempos del equipo de trabajo.
+
+6. Desde el inicio del ciclo se planteó una metodología de trabajo que permitió un buen acople de los integrantes del equipo, donde se percibe una comunicación activa y predisposición para solucionar los problemas presentados en el desarrollo de las actividades.
+
+7. Las revisiones en pares del código generado ayuda a obtener mejor calificación en temas de calidad.
+
+8. Se debe realizar un seguimiento contínuo del trabajo realizado en el teamwork, lo anterior para validar qué tan bien fueron estimados los tiempos de las tareas.
