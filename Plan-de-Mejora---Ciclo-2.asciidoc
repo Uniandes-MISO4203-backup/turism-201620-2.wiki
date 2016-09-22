@@ -1,0 +1,13 @@
+## Grupo: WalkersDevelop
+
+## Plan de Mejora - Ciclo 2
+
+1. Se debe mejorar el seguimiento de las tareas en Teamwork para llevar un mejor control del trabajo en grupo.
+
+2. Se deben crear las ramas de los requerimientos desde el inicio del ciclo, lo anterior para evitar commits sin revisión en la rama máster.
+
+3. Se debe registrar desde el inicio el plan de trabajo del equipo en teamwork para tener una visión más clara de las tareas a desarrollar.
+
+4. Solucionar los issues generados para mantener la calificación de calidad de la aplicación en SonarQube.
+
+5. Realizar las revisiones en pares de los requerimientos con más tiempo para evitar demoras en la entrega del ciclo.
