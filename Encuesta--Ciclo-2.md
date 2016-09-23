@@ -5,4 +5,4 @@
 |Felix Ruiz |Martín Albarracín | | | | |
 |Martín Albarracín |Andrés Osorio |El código generado cumple con las especificación solicitada. |Participa activamente en las reuniones del grupo. |Colabora con sus compañeros para solucionar los problemas bloqueantes que se presentan en el ciclo. | |
 |Andrés Osorio |Sebastián Gamba | | | | Se debe realizar el seguimiento en la herramienta Travis y mejorar las pruebas unitarias sobre el requerimiento.|
-|Sebastián Gamba |Juan Cepeda | | | | |
+|Sebastián Gamba |Juan Cepeda |El código generado cumple con lo especificado en el requerimiento |Participa en las reuniones de grupo y esta siempre dispuesto a ayudar al resto del equipo | | |
