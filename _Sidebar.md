@@ -20,6 +20,7 @@
    * [Métricas del Producto - Ciclo 2](Métrica Producto- Ciclo 2)
    * [Encuesta y Análisis Individual - Ciclo 2](Encuesta- Ciclo 2)
    * [Reflexión estrella de mar - Andrés](Reflexión estrella de mar - Andres - Ciclo 2)
+   * [Reflexión estrella de mar - Felix Ruiz](Reflexión estrella de mar Felix Ruiz Ciclo 2)
    * [Reflexión estrella de mar - Grupo](Reflexión estrella de mar - Grupo - Ciclo 2)
    * [Plan de Mejora](Plan de Mejora - Ciclo 2)
    * [Conclusiones Ciclo 2](Conclusiones Ciclo 2)
