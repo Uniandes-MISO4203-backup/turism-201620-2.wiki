@@ -26,7 +26,7 @@
 
 1. Desarrollar las tareas fuera de los tiempos establecidos.
 2. Descuidar el registro de las tareas realizadas en Teamwork.
-3. 
+3. Descuidar builds de Travis
 
 ### Dejar de Hacer:
 
