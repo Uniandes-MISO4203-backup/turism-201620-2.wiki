@@ -1,7 +1,7 @@
 # Encuesta Pares y Análisis Individual
 |Integrante |Evaluador |Código Generado |Participación |Compromiso| Análisis Individual|
 |---------|--------|--------|------|------|---------|
-|Juan Cepeda |Felix Ruiz | | | | |
+|Juan Cepeda |Felix Ruiz |El codigo cumple con el reqerimiento funcional | Realiza retroalimentaciones al grupo sobre inconvenientes y posibles mejoras|Acude a las reuniones y esta pendiente de las eventualidades |Debe seguir la practica de solicitar pull reuqest sobre una rama auxiliar |
 |Felix Ruiz |Martín Albarracín | | | | |
 |Martín Albarracín |Andrés Osorio | | | | |
 |Andrés Osorio |Sebastián Gamba | | | | Se debe realizar el seguimiento en la herramienta Travis y mejorar las pruebas unitarias sobre el requerimiento.|
