@@ -22,7 +22,7 @@ A continuación, se presenta el resultado del análisis realizado sobre el códi
 
 ### Duplicaciones:
 
-![Duplicaciones](https://docs.google.com/drawings/d/1_iHh6TJoYVO90Lj8ITQBfcbqYBAbt_URc2qNucqr8cE/pub?w=288&h=100)
+![Duplicaciones](https://docs.google.com/drawings/d/1rZvjqSAz0fms2HNw7Ee6qZ_mmvXiIQiQGygJgLY100o/pub?w=793&h=199)
 
 ### Deuda Técnica en el Tiempo 
 
