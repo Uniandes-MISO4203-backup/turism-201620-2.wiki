@@ -2,7 +2,7 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R024 |
 |Nombre caso de uso:| Preguntas frecuentes|
-|Autor: | MISO 4203 |
+|Autor: | Andrés Felipe Osorio Valencia |
 |Actor:| Agency|
 |Resumen:| El actor puede crear, editar, consultar o eliminar las preguntas frecuentes relacionadas con un Trip|
 |Precondición: | El usuario debe estar autenticado en la aplicación |
