@@ -26,6 +26,4 @@ A continuación, se presenta el resultado del análisis realizado sobre el códi
 
 ### Deuda Técnica en el Tiempo 
 
-
-
-![Cobertura](http://imgur.com/a/dMaWr)
+![Deuda Técnica](https://docs.google.com/drawings/d/1qy8ZDBsRDN6kI-y3epDQCWa9u_tIo7cCiSRO7CA_sJY/pub?w=625&h=465)
