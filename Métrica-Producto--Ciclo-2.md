@@ -11,6 +11,7 @@ A continuación, se presenta el resultado del análisis realizado sobre el códi
 
 ### Mantenibilidad:
 
+![Mantenibilidad](https://docs.google.com/drawings/d/1ymVNPF8izV6vPAeubJ8GW2s40a_hN7oXZKg8XR0hs4c/pub?w=624&h=317)
 
 ### Complejidad:
 
