@@ -2,7 +2,7 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R025 |
 |Nombre caso de uso:| Listado de usuarios desde Admin|
-|Autor: | MISO 4203 |
+|Autor: | Sebastian Gamba Pinilla |
 |Actor:| Admin|
 |Resumen:| El administrador puede consultar el listado de usuarios registrados según sus roles.|
 |Precondición: | El usuario administrador debe estar autenticado en la aplicación |
