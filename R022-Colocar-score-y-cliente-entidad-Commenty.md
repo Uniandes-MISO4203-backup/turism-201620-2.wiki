@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R021 |
+|Id caso de uso:| R022 |
 |Nombre caso de uso:| Colocar score y cliente entidad Commenty |
 |Autor: | Felix Ruiz|
 |Actor:|Admin - client  |
