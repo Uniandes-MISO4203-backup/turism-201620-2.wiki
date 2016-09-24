@@ -1,7 +1,7 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R022 |
-|Nombre caso de uso:| Colocar score y cliente entidad Commenty |
+|Nombre caso de uso:| Colocar score y cliente entidad Commentary |
 |Autor: | Felix Ruiz|
 |Actor:|Admin - client  |
 |Resumen:| El cliente ingresa descripcion,cliente y score  |
