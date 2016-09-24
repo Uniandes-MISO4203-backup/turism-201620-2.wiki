@@ -1,7 +1,7 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R022 |
-|Nombre caso de uso:| Add Enttiy Buys |
+|Id caso de uso:| R023 |
+|Nombre caso de uso:| Registrar compra |
 |Autor: | Martin Albarracin |
 |Actor:| Client |
 |Resumen:| El actor puede comprar un producto |
