@@ -12,5 +12,18 @@ A continuación, se presenta el resultado del análisis realizado sobre el códi
 ### Mantenibilidad:
 
 
+### Complejidad:
+
+![Complejidad](https://docs.google.com/drawings/d/1yncdLuVRuc1xqlma0QJsDnQiSQwxz_bM10Ae67ncJQg/pub?w=960&h=720)
+
+### Documentación:
+
+
+### Duplicaciones:
+
+
+### Deuda Técnica en el Tiempo 
+
+
 
 ![Cobertura](http://imgur.com/a/dMaWr)
