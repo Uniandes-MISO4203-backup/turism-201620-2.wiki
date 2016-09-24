@@ -13,12 +13,16 @@ A continuación, se presenta el resultado del análisis realizado sobre el códi
 
 
 ### Complejidad:
+
 ![Complejidad](https://docs.google.com/drawings/d/1yncdLuVRuc1xqlma0QJsDnQiSQwxz_bM10Ae67ncJQg/pub?w=960&h=720)
+
 ### Documentación:
 
+![Documentación](https://docs.google.com/drawings/d/1AEkW7d4ISb-dlUiJHkXhpwceX3i3UCJJ-KE-R14QFNo/pub?w=960&h=720)
 
 ### Duplicaciones:
 
+![Duplicaciones](https://docs.google.com/drawings/d/1_iHh6TJoYVO90Lj8ITQBfcbqYBAbt_URc2qNucqr8cE/pub?w=288&h=100)
 
 ### Deuda Técnica en el Tiempo 
 
