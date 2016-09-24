@@ -9,21 +9,16 @@
 
 ### Más de:
 
-1. 
-2. 
+1. Mantener la documentación actualizada al mismo tiempo que el proyecto avanza.
 
 ### Seguir Haciendo:
 
-1. .
-2. .
-3. .
+1. Apoyar a mis compañeros en caso de problemas técnicos.
 
 ### Menos de:
 
-1. .
-2. .
+1. Realizar las tareas asignadas por fuera del tiempo establecido, aún cuando se hace dentro de lo estimado.
 
 ### Dejar de Hacer:
 
 1. Dejar la documentación general de proyecto para último momento.
-2. .
