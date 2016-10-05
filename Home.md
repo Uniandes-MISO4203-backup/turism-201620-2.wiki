@@ -4,11 +4,11 @@
 
 |Nombre|Login uniandes|Rol|
 |------|--------------|---|
-|Andres Felipe Osorio|afosorio10|Lider|
-|Franz Sebastian Gamba|fsgamba10|       |
-|Martin Edgar Albarracin|mealbarracin10|       |
-|Felix Eduardo Ruiz|feruizruiz|       |
-|Juan Diego Cepeda|jdcepeda|       |
+|Andres Felipe Osorio|afosorio10|Líder de grupo|
+|Franz Sebastian Gamba|fsgamba10|Líder de soporte (web)|
+|Martin Edgar Albarracin|mealbarracin10|Líder de planeación|
+|Felix Eduardo Ruiz|feruizruiz|Líder de proceso y calidad|
+|Juan Diego Cepeda|jdcepeda|Líder de desarrollo|
 
 
 
