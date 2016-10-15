@@ -6,7 +6,7 @@
 |R029 |Felix Ruiz|...|Los trips deben tener la información de calificación y de comentarios de otros usuarios.|||||
 |R030|Andrés Osorio|...|Ajustar vista trips en home y vista detallada al seleccionar la imagen.|||||
 |R031|Sebastian Gamba|...|Crear item desde paquete turístico.|||||
-|R032|Felix Ruiz|...|Crear datos iniciales de prueba (mockaro).|||||
+|R032|Felix Ruiz|...|Crear datos iniciales de prueba (Mockaro).|||||
 |R033|Juan Cepeda|...|Ajustar perfil usuario cliente y agregar medios de pago.|||||
 |R034|Juan Cepeda / Andrés Osorio|...|CRUD oferta turistica.|||||
 |R035|Todos|...|Mejorar cobertura pruebas aplicación.|||||
