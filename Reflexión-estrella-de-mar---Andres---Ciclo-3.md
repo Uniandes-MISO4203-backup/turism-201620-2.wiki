@@ -22,6 +22,7 @@
 
 1. Desarrollar las tareas fuera de los tiempos establecidos.
 2. Descuidar el registro de las tareas realizadas en Teamwork.
+3. Demorar el registro de la información solicitada en las herramientas.
 
 ### Dejar de Hacer:
 
