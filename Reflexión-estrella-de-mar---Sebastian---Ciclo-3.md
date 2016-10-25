@@ -9,8 +9,7 @@
 
 ### Más de:
 
-1.Apoyo a los demás integrantes del grupo.
-2. Mas disciplina con la documentación de la Wiki
+1. Apoyo a los demás integrantes del grupo.
 
 ### Seguir Haciendo:
 
@@ -21,8 +20,10 @@
 ### Menos de:
 
 1. Descuidar la documentación de la Wiki
+2. Integracion tardia de los requerimientos.
 
 ### Dejar de Hacer:
 
 1. Subir cambios que generen problemas en Travis.
 2. Subir cambios que disminuyan los indicadores de calidad de la aplicación.
+3. Probar travis a ultima hora
