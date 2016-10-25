@@ -15,6 +15,7 @@
    * [Matriz Req](Requerimientos Ciclo 2)
    * [Casos de Uso](Casos de Uso Ciclo 2)
    * [Arquitectura del proyecto](Arquitectura del Proyecto Ciclo 2)
+   * [R026 User interface](R026 User interface)
    * [Riesgos Proyecto - Ciclo 2](Riesgos Proyecto - Ciclo 2)
    * [Métricas del Proceso - Ciclo 2](Métrica Proceso- Ciclo 2)
    * [Métricas del Producto - Ciclo 2](Métrica Producto- Ciclo 2)
