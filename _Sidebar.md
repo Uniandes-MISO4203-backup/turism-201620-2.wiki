@@ -44,4 +44,5 @@
    * [R026 User interface](R026 User interface)
    * [R027 Crear vista para rol Visitante](R027 Crear vista para rol Visitante)
    * [R030 Vista detallada Trip] (R030 Vista Trip)
+   * [R031 Crear item desde paquete turístico] (R031 Crear item desde paquete turístico)
    * [R034 Crud Oferta Turística] (R034 Oferta Turística)
