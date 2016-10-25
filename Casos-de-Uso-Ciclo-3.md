@@ -1,7 +1,10 @@
 ## Casos de Uso Ciclo 3
 
-* [R021 Complementar entidad paseo](R021 Complementar entidad paseo)
-* [R022 Adicionar comentarios](R022 Colocar score y cliente entidad Commentary)
-* [R023 Registrar compra](R023 Registrar compra)
-* [R024 Preguntas frecuentes](R024 Preguntas frecuentes)
-* [R025 Visualización de usuarios y roles](R025 Listado de Usuarios desde Admin)
+* [R026 Mejorar la interfaz de usuario]()
+* [R027 Crear Vista para Rol visitante]()
+* [R028 Crear Modulo Promoción]()
+* [R029 Viajes con información de calificación y de comentarios de otros usuarios]()
+* [R030 Ajustar vista trips en home y vista detallada al seleccionar la imagen]()
+* [R031 Crear item desde paquete turístico]()
+* [R033 Ajustar perfil usuario cliente y agregar medios de pago]()
+* [R034 Desarrollar Oferta Turistica]()
