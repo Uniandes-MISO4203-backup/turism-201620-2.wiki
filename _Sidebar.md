@@ -31,7 +31,6 @@
 ## Ciclo 3
    * [Riesgos Proyecto - Ciclo 3](Riesgos Proyecto - Ciclo 3)
    * [Matriz Req](Requerimientos Ciclo 3)
-   * [Reflexión Estrella de Mar Martin Albarracin ciclo 3]()
 
    * [Reflexión estrella de mar - Andrés](Reflexión estrella de mar - Andres - Ciclo 3)
    * [Reflexión estrella de mar - Martin](Reflexión Estrella de Mar Martin Albarracin)
