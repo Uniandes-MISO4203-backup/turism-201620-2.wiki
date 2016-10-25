@@ -5,7 +5,7 @@
 |R028 |Felix Ruiz|...|Debe haber vistas promocionales de algunos de los productos que se están vendiendo (sobre todo para el usuario visitante)|||||
 |R029 |Felix Ruiz|...|Los trips deben tener la información de calificación y de comentarios de otros usuarios.|||||
 |R030|Andrés Osorio|...|Ajustar vista trips en home y vista detallada al seleccionar la imagen.|||||
-|R031|Sebastian Gamba|...|Crear item desde paquete turístico.|||||
+|R031|Sebastian Gamba|...|Crear item desde paquete turístico.||||Se debe ajustar la vista de los trips en el home y permitir la consulta detallada de estos.|
 |R032|Felix Ruiz|...|Crear datos iniciales de prueba (Mockaro).|||||
 |R033|Juan Cepeda|...|Ajustar perfil usuario cliente y agregar medios de pago.|||||
 |R034|Juan Cepeda / Andrés Osorio|...|CRUD oferta turistica.|||||
