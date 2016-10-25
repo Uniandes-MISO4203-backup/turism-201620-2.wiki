@@ -42,5 +42,6 @@
    * [Reflexión estrella de mar - Juan](Reflexión estrella de mar Juan Ciclo 3)
    * [Reflexión estrella de mar - Grupo](Reflexión estrella de mar - Grupo - Ciclo 3)
    * [R026 User interface](R026 User interface)
+   * [R027 Crear vista para rol Visitante](R027 Crear vista para rol Visitante)
    * [R030 Vista detallada Trip] (R030 Vista Trip)
    * [R034 Crud Oferta Turística] (R034 Oferta Turística)
