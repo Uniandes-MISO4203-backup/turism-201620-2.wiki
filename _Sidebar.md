@@ -41,3 +41,4 @@
    * [Reflexión estrella de mar - Grupo](Reflexión estrella de mar - Grupo - Ciclo 3)
    * [R026 User interface](R026 User interface)
    * [R030 Vista detallada Trip] (R030 Vista Trip)
+   * [R034 Crud Oferta Turística] (R034 Oferta Turística)
