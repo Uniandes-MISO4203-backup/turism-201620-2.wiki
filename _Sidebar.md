@@ -46,3 +46,9 @@
    * [R030 Vista detallada Trip] (R030 Vista Trip)
    * [R031 Crear item desde paquete turístico] (R031 Crear item desde paquete turístico)
    * [R034 Crud Oferta Turística] (R034 Oferta Turística)
+
+
+## Ciclo 4
+   * [Objetivos Proyecto - Ciclo 4](Objetivos Proyecto - Ciclo 4)
+   * [Riesgos Proyecto - Ciclo 4](Riesgos Proyecto - Ciclo 4)
+   * [Matriz Req](Requerimientos Ciclo 4)
