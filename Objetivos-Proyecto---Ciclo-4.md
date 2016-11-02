@@ -4,7 +4,7 @@
 
 ###1. Reducir la deuda técnica de la aplicación.
 ####1.1 Métricas:
-* 
+
 ###2. Construir un producto de buena calidad.
 ####2.1 Métricas:
 
