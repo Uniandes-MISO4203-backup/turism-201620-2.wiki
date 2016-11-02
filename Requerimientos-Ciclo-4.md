@@ -10,6 +10,7 @@
 |R044|Juan Cepeda / Andrés Osorio|...|CRUD oferta turistica.||||Integración de cambios a la linea master, Se debe permitir agregar varios destinos a la entidad Trip para la creación de las ofertas turísticas.|
 |R045|Todos|...|Mejorar cobertura pruebas aplicación.|||||
 |R046|Todos|...|Corrección issues Sonar.|||||
+|R047|Todos|...|Agregar condiciones al paquete turístico(Trip).|||||
 
 
 
