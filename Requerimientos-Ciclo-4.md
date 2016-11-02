@@ -7,7 +7,7 @@
 |R041|Sebastian Gamba|...|Crear item desde paquete turístico.||||Se debe ajustar la vista de los trips en el home y permitir la consulta detallada de estos.|
 |R042|Felix Ruiz|...|Crear datos iniciales de prueba (Mockaro).|||||
 |R043|Juan Cepeda|...|Mejorar la interfaz en el ajuste del perfil usuario cliente, Mejor la interfaz de agregar medios de pago.|||||
-|R044|Juan Cepeda / Andrés Osorio|...|CRUD oferta turistica.||||Integración de cambios a la linea master, Se debe permitir agregar varios destinos a la entidad Trip para la creación de las ofertas turísticas.|
+|R044|Juan Cepeda / Andrés Osorio|...|Complementar funcionalidad de oferta turistica.||||Integración de cambios a la linea master, Se debe permitir agregar varios destinos a la entidad Trip para la creación de las ofertas turísticas.|
 |R045|Todos|...|Mejorar cobertura pruebas aplicación.|||||
 |R046|Todos|...|Corrección issues Sonar.|||||
 |R047|Sebastian Gamba|...|Agregar condiciones al paquete turístico(Trip).|||||
