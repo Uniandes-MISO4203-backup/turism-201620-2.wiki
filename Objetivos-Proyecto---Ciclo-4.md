@@ -11,6 +11,7 @@
 ###3. Cumplir con las tareas asignadas en los tiempos establecidos.
 ####3.1 Métricas:
 
-###4. Realizar una estimación más detallada del proyecto para facilitar el control y seguimiento de las tareas ejecutadas. 
+###4. Mejorar la planeación y estimación de los requerimientos. 
+####4.1 Métricas:
 
-5. 
+###5. 
