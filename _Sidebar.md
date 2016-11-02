@@ -50,5 +50,4 @@
 
 ## Ciclo 4
    * [Objetivos Proyecto - Ciclo 4](Objetivos Proyecto - Ciclo 4)
-   * [Riesgos Proyecto - Ciclo 4](Riesgos Proyecto - Ciclo 4)
    * [Matriz Req](Requerimientos Ciclo 4)
