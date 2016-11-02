@@ -3,6 +3,8 @@
 ## Objetivos Principales del Proyecto - Ciclo 4
 
 ###1. Reducir la deuda técnica de la aplicación.
+* Métricas:
+
 
 
 2. Reducir la deuda técnica del proyecto.
