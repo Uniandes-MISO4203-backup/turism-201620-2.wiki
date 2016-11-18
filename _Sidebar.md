@@ -43,7 +43,7 @@
    * [Reflexión estrella de mar - Grupo](Reflexión estrella de mar - Grupo - Ciclo 3)
    * [R026 User interface](R026 User interface)
    * [R027 Crear vista para rol Visitante](R027 Crear vista para rol Visitante)
-   * [R028 Requermiento R028 Indicador Promociones](Requermiento R028 Indicador Promociones)
+   * [Requermiento R028 Indicador Promociones](Requermiento R028 Indicador Promociones)
    * [R030 Vista detallada Trip] (R030 Vista Trip)
    * [R031 Crear item desde paquete turístico] (R031 Crear item desde paquete turístico)
    * [R034 Crud Oferta Turística] (R034 Oferta Turística)
