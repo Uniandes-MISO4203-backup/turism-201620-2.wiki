@@ -3,7 +3,7 @@
 |R026 |Martin Albarrracin|...|Mejorar la interface usuario de la aplicación en cuanto a colores, distribución de la info y otros elementos a continuación.|||||
 |R027 |Sebastian Gamba|...|Crear vista para rol Visitante.|||||
 |R028 |Felix Ruiz|...|Debe haber vistas promocionales de algunos de los productos que se están vendiendo (sobre todo para el usuario visitante)|||||
-|R029 |Felix Ruiz|...|Los trips deben tener la información de calificación y de comentarios de otros usuarios.|||||
+|R029 |Felix Ruiz|...|Los trips deben tener la información de calificación y de comentarios.|||||
 |R030|Andrés Osorio|...|Ajustar vista trips en home y vista detallada al seleccionar la imagen.|||||
 |R031|Sebastian Gamba|...|Crear item desde paquete turístico.||||Se debe ajustar la vista de los trips en el home y permitir la consulta detallada de estos.|
 |R032|Felix Ruiz|...|Crear datos iniciales de prueba (Mockaro).|||||
