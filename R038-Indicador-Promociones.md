@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R028 |
+|Id caso de uso:| R038 |
 |Nombre caso de uso:|  	Debe haber vistas promocionales |
 |Autor: | Felix Ruiz |
 |Actor:| Agency|
