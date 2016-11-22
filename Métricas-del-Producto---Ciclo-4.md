@@ -4,6 +4,8 @@
 
 ### Tamaño Aplicación (Líneas de Código):
 
+***
+
 A la fecha de terminación del Ciclo 4, el tamaño de la aplicación es de 10691 lineas de código lógicas ejecutables.
 
 * A continuación se muestra un comparativo, en lineas de código, entre el Ciclo 3 y el Ciclo 4 y su distribución:
@@ -61,3 +63,8 @@ Se tiene un aumento de cobertura de pruebas del 59% a un 68.8%, cumpliendo con e
 
 ### Costos de Calidad:
 
+#### Costo Calidad = Costo Conformiad + Costo No Conformidad  
+
+   * Costo Conformidad    =  41.5  Hras 
+   * Costo No Conformidad =  29.16 Hras  
+   * COSTO CALIDAD        =  70.66 Hras 
