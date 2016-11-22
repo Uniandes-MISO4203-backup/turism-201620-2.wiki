@@ -64,6 +64,7 @@
    * [R039 Los Trips deben tener la información de calificación y de comentarios ](R039 Los Trips deben tener la información de calificación y de comentarios )
    * [R040 Ajuste Vista Detallada Trip] (R040 Ajuste Vista Trip)
    * [R044 Complementar datos destinos asociados a Oferta] (R044 Oferta Turística v2)
+##
 ### Retrospectiva
    * [Reflexión estrella de mar - Andrés Osorio](Reflexión estrella de mar - Andres - Ciclo 4)
    * [Reflexión estrella de mar - Martin Albarracín](Reflexión Estrella de Mar Martin Albarracin - Ciclo 4)
