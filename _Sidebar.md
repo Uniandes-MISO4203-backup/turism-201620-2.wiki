@@ -66,6 +66,7 @@
    * [R038 Indicador Promociones](R038 Indicador Promociones)
    * [R039 Los Trips deben tener la información de calificación y de comentarios ](R039 Los Trips deben tener la información de calificación y de comentarios )
    * [R040 Ajuste Vista Detallada Trip] (R040 Ajuste Vista Trip)
+   * [R043 Perfil de usuario y medios de pago](R043 Perfil de usuario y medios de pago)
    * [R044 Complementar datos destinos asociados a Oferta] (R044 Oferta Turística v2)
 
 ### Retrospectiva
