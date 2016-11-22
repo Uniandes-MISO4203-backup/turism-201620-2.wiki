@@ -4,8 +4,6 @@
 
 ### Tamaño Aplicación (Líneas de Código):
 
-***
-
 A la fecha de terminación del Ciclo 4, el tamaño de la aplicación es de 10691 lineas de código lógicas ejecutables.
 
 * A continuación se muestra un comparativo, en lineas de código, entre el Ciclo 3 y el Ciclo 4 y su distribución:
@@ -37,6 +35,8 @@ A la fecha de terminación del Ciclo 4, el tamaño de la aplicación es de 10691
 |Pruebas Front-End|2568|Pruebas Front-End|2738|
 |Pruebas Back-End|1830|Pruebas Back-End|2080|
 
+***
+
 ### Porcentaje de Implementación:
 
 Se plantean 11 requerimientos de los cuales 10 fueron finalizados en su totalidad, lo cual corresponde a un 90.09% de implementación.
@@ -55,11 +55,15 @@ Se plantean 11 requerimientos de los cuales 10 fueron finalizados en su totalida
 |R046 |Corrección issues Sonar.|100|
 |R047 |Agregar condiciones al paquete turístico(Trip).|100|
 
+***
+
 ### Cubrimiento de Pruebas:
 
 Se tiene un aumento de cobertura de pruebas del 59% a un 68.8%, cumpliendo con el objetivo propuesto del 65%.
 
 ![](https://s4.postimg.org/ucdo8wtv1/Cobertura_Ciclo4.png)
+
+***
 
 ### Costos de Calidad:
 
