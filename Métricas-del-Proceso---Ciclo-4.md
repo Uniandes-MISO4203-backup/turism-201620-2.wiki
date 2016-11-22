@@ -22,11 +22,11 @@ Adicionalmente, se tiene un desfase de 25 horas con respecto al tiempo estimado,
 
 Para verificar el comportamiento del ciclo se presentan las siguientes gráficas:
 
-##### Valor Planeado Acumulado vs Valor Ganado Acumulado
+#### Valor Planeado Acumulado vs Valor Ganado Acumulado
 
 ![](https://s21.postimg.org/ni3cuju1j/ganado6.png)
 
-##### Costo Planeado vs Costo Real
+#### Costo Planeado vs Costo Real
 
 ![](https://s12.postimg.org/x17o6d0wt/ganado5.png)
 
