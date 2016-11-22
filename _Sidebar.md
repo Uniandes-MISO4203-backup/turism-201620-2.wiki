@@ -59,8 +59,8 @@
    * [Lista Chequeo - Ciclo 4](Lista Chequeo - Ciclo 4)
    * [Matriz Req](Requerimientos Ciclo 4)
    * [Arquitectura del proyecto](Arquitectura del Proyecto Ciclo 4)
-   * [Méticas del Producto](Métricas del Producto - Ciclo 4)
-   * [Méticas del Proceso](Métricas del Proceso - Ciclo 4)
+   * [Métricas del Producto](Métricas del Producto - Ciclo 4)
+   * [Métricas del Proceso](Métricas del Proceso - Ciclo 4)
    * [Costos Calidad ](Costos Calidad - Ciclo 4)
 
 ##### Casos de uso
