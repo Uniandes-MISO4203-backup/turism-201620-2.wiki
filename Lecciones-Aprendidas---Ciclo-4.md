@@ -13,12 +13,32 @@
 
 ### Mejoras Generales Equipo:
 
-
+* Llevar un mejor control de las tareas del TeamWork.
+* Realizar la estimación de las tareas por puntos funcionales.
+* Realizar la entrega de las tareas en los tiempos estimados.
 
 ### Mejoras Generales Individuos:
 
+#### Andrés Osorio
 
+* Realizar la entrega de los desarrollos en los tiempos acordados.
+
+#### Sebastián Gamba
+
+* Llevar un mejor seguimiento de las actividades en TeamWork.
+
+#### Juan Cepeda
+
+* Colaborar más con mis compañeros.
+
+#### Felix Ruiz
+
+* Reportar con suficiente tiempo las dificultades presentadas.
+
+#### Martín Albarracín
+
+* Realizar las pruebas unitarias para obtener un software de mejor calidad.
 
 ### Mejoras Generales Curso:
 
-
+* 
