@@ -59,6 +59,7 @@
    * [Lista Chequeo - Ciclo 4](Lista Chequeo - Ciclo 4)
    * [Matriz Req](Requerimientos Ciclo 4)
    * [Arquitectura del proyecto](Arquitectura del Proyecto Ciclo 4)
+   * [Milestones](Milestones - Ciclo 4)
 
 ##### Requerimietos
    * [R037 Continuar Mejoras de interfaz ](R038 Continuar Mejoras de interfaz)
