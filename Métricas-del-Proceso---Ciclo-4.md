@@ -14,7 +14,7 @@ Para realizar un seguimiento más preciso del avance durante el ciclo, se realiz
 
 Para llevar un control del avance del ciclo, se realiza el seguimiento del tiempo empleado en cada una de las tareas para obtener un comparativo del costo planeado vs el costo real de los requerimientos, al igual que el valor ganado a medida que se desarrollan las tareas.
 
-![](https://s22.postimg.org/7mam6vj0x/ganado3.png)
+![](https://s22.postimg.org/3prq0uh2p/ganado4.png)
 
 
 ### Productividad del Equipo:
