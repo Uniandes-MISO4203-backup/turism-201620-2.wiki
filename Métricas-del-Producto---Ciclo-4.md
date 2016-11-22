@@ -67,8 +67,14 @@ Se tiene un aumento de cobertura de pruebas del 59% a un 68.8%, cumpliendo con e
 
 ### Costos de Calidad:
 
-#### Costo Calidad = Costo Conformiad + Costo No Conformidad  
+#### Costo Calidad = Costo Conformidad + Costo No Conformidad  
 
-   * Costo Conformidad    =  41.5  Hras 
-   * Costo No Conformidad =  29.16 Hras  
-   * COSTO CALIDAD        =  70.66 Hras 
+   * Costo Conformidad    =  41.5  horas 
+   * Costo No Conformidad =  29.16 horas  
+   * COSTO CALIDAD        =  70.66 horas
+
+***
+
+## Referencias
+
+* LocMetrics [www.locmetrics.com](http://locmetrics.com/)
