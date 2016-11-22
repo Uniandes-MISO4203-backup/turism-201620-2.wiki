@@ -1,6 +1,6 @@
 |Req |Dueño | Revisado por| Requerimiento | Completo | No Ambiguo | Verificable | Justificación |
 |----|----|----|----|----|----|----|----|
-|R037 |Martin Albarrracin|...|Continuar con las mejoras de la interface de usuario de la aplicación en cuanto a colores, distribución de la info y otros elementos a continuación.|||||
+|R037 |Martin Albarrracin|...|Continuar con las mejoras de la interface de usuario de la aplicación en cuanto a colores, distribución de la info y otros elementos a continuación.||||se realiza para brindarle al usuario una mejor experiencia al navegar, se desea presentar una interfaz mas intuitiva que permita al usuario identificar facilmente las funcionailidades que presenta la aplicación|
 |R038 |Felix Ruiz|...|Debe haber vistas promocionales de algunos de los productos que se están vendiendo (sobre todo para el usuario visitante), indicando el porcentaje de descuento|||||
 |R039 |Felix Ruiz|...|Refactor del botón de calificación y comentarios de otros usuarios sobre los trips.|||||
 |R040|Andrés Osorio|...|Complementar el ajuste en la vista trips que redirrecciona a vista detallada al seleccionar la imagen.||||Para permitir una mejor experiencia de usuario, se debe mejorar la presentación de la información detallada del trip.|
