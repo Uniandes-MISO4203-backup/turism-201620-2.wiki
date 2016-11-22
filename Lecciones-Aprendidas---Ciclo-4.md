@@ -41,4 +41,5 @@
 
 ### Mejoras Generales Curso:
 
-* 
+* Dedicar más tiempo a temas de gestión y no invertir la mayoría del tiempo en codificación.
+* Ser más flexible en cuanto a los lenguajes de desarrollo para dedicar más tiempo a temas de gestión de proyecto.
