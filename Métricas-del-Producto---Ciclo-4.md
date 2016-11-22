@@ -16,7 +16,9 @@ A la fecha de terminación del Ciclo 4, el tamaño de la aplicación es de 10691
 #### Total de líneas de código: 10691 (SLOC-L)
 ![](https://docs.google.com/drawings/d/1ck7I4AaSs0q3KgD_kOjSmrRy70Ck1j7bR37MqYKNIVE/pub?w=737&h=226)
 
-A primera vista se puede observar que hay una disminución de lineas de código considerable, en lugar de un aumento, esto se debe a que en el Ciclo 3 con la intención de mejorar la presentación de aplicación se subió al repositorio una gran cantidad de código JavaScript y CSS que no debía subirse y que lo ideal hubiera sido manejar por dependencias. Para el Ciclo 4 se hizo un correcto manejo de todas estas librerías añadiéndolas a las dependencias de Bower. Para dar mas claridad y mostrar puntualmente donde se presento la disminución, se presenta la siguiente tabla comparativa en la que se puede ver una separación por capa y por tipos de archivo:
+
+A primera vista se puede observar que hay una disminución de lineas de código considerable, en lugar de un aumento. Lo anterior se debe a que en el Ciclo 3, con la intención de mejorar la presentación de aplicación se subió al repositorio una gran cantidad de código JavaScript y CSS de librerías y estilos que no debía subirse. Para el Ciclo 4 se hizo un correcto manejo de todas estas librerías añadiéndolas a las dependencias de Bower y se eliminaron fisicamente del repositorio. Para dar mas claridad y mostrar puntualmente donde se presento la disminución, se muestra la siguiente tabla comparativa en la que se puede ver una separación por capa y por tipos de archivo:
+
 
 |**Ciclo 3**||**Ciclo 4**||
 |-------|-------|-------|-------|
