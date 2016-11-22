@@ -1,3 +1,4 @@
+|||
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R043 |
 |Nombre caso de uso:| Perfil de usuario y medios de pago |
