@@ -8,7 +8,7 @@ Para este ciclo 4 que cuenta con 4 semanas, se dispone de 5 integrantes con una 
 
 ![](https://s14.postimg.org/hs8shcxr5/ganado1.png)
 
-Para realizar un seguimiento más preciso del avance durante el ciclo, se realiza la planeación detallada de los requerimientos y tareas:
+Para realizar un seguimiento más preciso del avance durante el ciclo, se realiza la planeación detallada de los requerimientos y tareas. Estas tareas se distribuyen tomando como guía el plan de trabajo registrado en el Teamwork:
 
 ![](https://s21.postimg.org/qi6u1wnpj/ganado2.png)
 
