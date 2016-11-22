@@ -77,4 +77,4 @@ Se tiene un aumento de cobertura de pruebas del 59% a un 68.8%, cumpliendo con e
 
 ## Referencias
 
-* LocMetrics - [www.locmetrics.com](http://locmetrics.com/) - Herramienta para el conteo de líneas de código
+* **LocMetrics -** [www.locmetrics.com](http://locmetrics.com/) - Herramienta para el conteo de líneas de código
