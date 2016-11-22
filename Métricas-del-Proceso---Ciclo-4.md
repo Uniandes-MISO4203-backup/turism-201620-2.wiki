@@ -30,6 +30,10 @@ Para verificar el comportamiento del ciclo se presentan las siguientes gráficas
 
 ![](https://s12.postimg.org/x17o6d0wt/ganado5.png)
 
+El archivo con la estimación de las actividades puede ser consultado en el siguiente link:
+
+https://uniandesedu.teamwork.com/#files/3131383
+
 ### Productividad del Equipo:
 
 Para este ciclo 4 se tienen 10.691 líneas de código lógicas ejecutables, las cuales fueron desarrolladas en un total de 205 horas. Con lo anterior, teniendo en cuenta que son 5 integrantes se tiene una productividad de 52 líneas de código por hora.
