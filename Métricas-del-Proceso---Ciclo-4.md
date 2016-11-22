@@ -32,4 +32,4 @@ Para verificar el comportamiento del ciclo se presentan las siguientes gráficas
 
 ### Productividad del Equipo:
 
-
+Para este ciclo 4 se tienen 10.691 líneas de código lógicas ejecutables, las cuales fueron desarrolladas en un total de 205 horas. Con lo anterior, teniendo en cuenta que son 5 integrantes se tiene una productividad de 52 líneas de código por hora.
