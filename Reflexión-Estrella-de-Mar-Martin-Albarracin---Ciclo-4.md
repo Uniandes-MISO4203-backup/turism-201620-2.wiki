@@ -10,16 +10,17 @@
 ### Más de:
 
 1. Apoyo efectivo a los compañeros del grupo
+2. Aumento de la participación efectiva en las reuniones
 
 ### Seguir Haciendo:
 
 1. Seguir realizando la planeación de las reuniones semanales.
-2. Continuar con el mismo interés e el desarrollo de actividades de la materia
 
 ### Menos de:
 
 1. No cumplir con las trabajos que se dejan para los integrantes del grupo
 2. Dejar le cubrimiento de pruebas para ultima hora
+3. No estar estar revisando las metricas de sonar que dan retroalimentación a la calidad de codigo
 
 ### Dejar de Hacer:
 
