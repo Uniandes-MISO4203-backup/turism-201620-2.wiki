@@ -61,6 +61,7 @@
    * [Arquitectura del proyecto](Arquitectura del Proyecto Ciclo 4)
 
 ##### Casos de uso
+   * [R037 Continuar Mejoras de interfaz ](R038 Continuar Mejoras de interfaz)
    * [R038 Indicador Promociones](R038 Indicador Promociones)
    * [R039 Los Trips deben tener la información de calificación y de comentarios ](R039 Los Trips deben tener la información de calificación y de comentarios )
    * [R040 Ajuste Vista Detallada Trip] (R040 Ajuste Vista Trip)
