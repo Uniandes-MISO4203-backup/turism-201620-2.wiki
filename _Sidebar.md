@@ -59,19 +59,15 @@
    * [Lista Chequeo - Ciclo 4](Lista Chequeo - Ciclo 4)
    * [Matriz Req](Requerimientos Ciclo 4)
    * [Arquitectura del proyecto](Arquitectura del Proyecto Ciclo 4)
-   * [Métricas del Producto](Métricas del Producto - Ciclo 4)
-   * [Métricas del Proceso](Métricas del Proceso - Ciclo 4)
-   * [Costos Calidad ](Costos Calidad - Ciclo 4)
-   * [Lecciones Aprendidas ](Lecciones Aprendidas - Ciclo 4)
-   * [Datos Mockaro](Datos Mockaro - Ciclo 4)
 
-##### Casos de uso
+##### Requerimietos
    * [R037 Continuar Mejoras de interfaz ](R038 Continuar Mejoras de interfaz)
    * [R038 Indicador Promociones](R038 Indicador Promociones)
    * [R039 Los Trips deben tener la información de calificación y de comentarios ](R039 Los Trips deben tener la información de calificación y de comentarios )
    * [R040 Ajuste Vista Detallada Trip] (R040 Ajuste Vista Trip)
    * [R043 Perfil de usuario y medios de pago](R043 Perfil de usuario y medios de pago)
    * [R044 Complementar datos destinos asociados a Oferta] (R044 Oferta Turística v2)
+   * [Datos Mockaro](Datos Mockaro - Ciclo 4)
 
 ### Retrospectiva
    * [Reflexión estrella de mar - Andrés Osorio](Reflexión estrella de mar - Andres - Ciclo 4)
@@ -80,3 +76,9 @@
    * [Reflexión estrella de mar - Sebastian Gamba](Reflexión estrella de mar Sebastian - Ciclo 4)
    * [Reflexión estrella de mar - Juan Cepeda](Reflexión estrella de mar Juan - Ciclo 4)
    * [Reflexión estrella de mar - Grupo](Reflexión estrella de mar - Grupo - Ciclo 4)
+
+### Conclusión
+   * [Métricas del Producto](Métricas del Producto - Ciclo 4)
+   * [Métricas del Proceso](Métricas del Proceso - Ciclo 4)
+   * [Costos Calidad ](Costos Calidad - Ciclo 4)
+   * [Lecciones Aprendidas ](Lecciones Aprendidas - Ciclo 4)
