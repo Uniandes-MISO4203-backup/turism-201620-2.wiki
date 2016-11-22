@@ -16,6 +16,9 @@ Para llevar un control del avance del ciclo, se realiza el seguimiento del tiemp
 
 ![](https://s22.postimg.org/3prq0uh2p/ganado4.png)
 
+Para lo anterior, se obtiene un valor ganado del 89% del total de las actividades registradas, esto debido a que dos ellas no fueron finalizadas en su totalidad.
+
+Adicionalmente, se tiene un desfase de 25 horas con respecto al tiempo estimado, lo cual nos da un margen del 13.88% cumpliendo con el objetivo de mantener un margen máximo del 15% de lo estimado.
 
 ### Productividad del Equipo:
 
