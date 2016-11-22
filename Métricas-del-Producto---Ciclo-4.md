@@ -28,7 +28,8 @@ Se plantean 11 requerimientos de los cuales 10 fueron finalizados en su totalida
 
 ### Cubrimiento de Pruebas:
 
-https://s4.postimg.org/ucdo8wtv1/Cobertura_Ciclo4.png
+![](https://s4.postimg.org/ucdo8wtv1/Cobertura_Ciclo4.png)
+
 
 ### Costos de Calidad:
 
