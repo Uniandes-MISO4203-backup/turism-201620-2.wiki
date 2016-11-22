@@ -80,5 +80,4 @@
 ### Conclusión
    * [Métricas del Producto](Métricas del Producto - Ciclo 4)
    * [Métricas del Proceso](Métricas del Proceso - Ciclo 4)
-   * [Costos Calidad ](Costos Calidad - Ciclo 4)
    * [Lecciones Aprendidas ](Lecciones Aprendidas - Ciclo 4)
