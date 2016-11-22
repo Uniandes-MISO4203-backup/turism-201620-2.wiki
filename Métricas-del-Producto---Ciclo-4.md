@@ -17,7 +17,10 @@ A la fecha de terminación del Ciclo 4, el tamaño de la aplicación es de 10691
 |CSS (.css)|6420|CSS (.css)|410|
 |**Capa**|**Líneas de código lógicas ejecutables (SLOC-L)**|**Capa**|**Líneas de código lógicas ejecutables (SLOC-L)**|
 |Front-End|11901|Front-End|3076|
-|Servicios||Servicios|
+|Servicios|1390|Servicios|1662|
+|Back-End|951|Back-End|1135|
+|Pruebas Front-End|2568|Pruebas Front-End|2738|
+|Pruebas Back-End|1830|Pruebas Back-End|2080|
 
 ### Porcentaje de Implementación:
 
