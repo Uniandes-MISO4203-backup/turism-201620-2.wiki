@@ -20,6 +20,16 @@ Para lo anterior, se obtiene un valor ganado del 89% del total de las actividade
 
 Adicionalmente, se tiene un desfase de 25 horas con respecto al tiempo estimado, lo cual nos da un margen del 13.88% cumpliendo con el objetivo de mantener un margen máximo del 15% de lo estimado.
 
+Para verificar el comportamiento del ciclo se presentan las siguientes gráficas:
+
+##### Valor Planeado Acumulado vs Valor Ganado Acumulado
+
+![](https://s21.postimg.org/ni3cuju1j/ganado6.png)
+
+##### Costo Planeado vs Costo Real
+
+![](https://s12.postimg.org/x17o6d0wt/ganado5.png)
+
 ### Productividad del Equipo:
 
 
