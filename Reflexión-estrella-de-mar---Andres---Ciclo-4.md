@@ -15,8 +15,7 @@
 ### Seguir Haciendo:
 
 1. Seguir realizando la planeación de las reuniones semanales.
-2. Seguir apoyando a los integrantes del grupo.
-3. Seguir validando el avance de las tareas de cada integrante del equipo.
+2. Seguir validando el avance de las tareas de cada integrante del equipo.
 
 ### Menos de:
 
@@ -26,5 +25,4 @@
 
 ### Dejar de Hacer:
 
-1. Subir cambios que generen problemas en Travis.
-2. Subir cambios que disminuyan los indicadores de calidad de la aplicación.
+1. Subir cambios que disminuyan los indicadores de calidad de la aplicación.
