@@ -8,7 +8,7 @@ A la fecha de terminación del Ciclo 4, el tamaño de la aplicación es de 10691
 
 * A continuación se muestra un comparativo, en lineas de código, por tipos de archivos y por capa entre el Ciclo 3 y el Ciclo 2:
 
-|**Ciclo 3**||**Ciclo 4**||
+|**Ciclo 3**|![](https://docs.google.com/drawings/d/1FYkEMI_UnhSUoHUQLMuH7cVlfvOekJb4GVqw_xroElY/pub?w=653&h=226)|**Ciclo 4**|![](https://docs.google.com/drawings/d/1ck7I4AaSs0q3KgD_kOjSmrRy70Ck1j7bR37MqYKNIVE/pub?w=737&h=226)|
 |-------|-------|-------|-------|
 |**Tipo**|**Líneas de código lógicas ejecutables (SLOC-L)**|**Tipo**|**Líneas de código lógicas ejecutables (SLOC-L)**|
 |Java (.java)|6739|Java (.java)|7615|
