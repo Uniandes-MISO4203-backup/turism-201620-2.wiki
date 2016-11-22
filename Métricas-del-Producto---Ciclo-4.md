@@ -24,12 +24,11 @@ Se plantean 11 requerimientos de los cuales 10 fueron finalizados en su totalida
 |R046 |Corrección issues Sonar.|100|
 |R047 |Agregar condiciones al paquete turístico(Trip).|100|
 
-
-
 ### Cubrimiento de Pruebas:
 
-![](https://s4.postimg.org/ucdo8wtv1/Cobertura_Ciclo4.png)
+Se tiene un aumento de cobertura de pruebas del 59% a un 68.8%, cumpliendo con el objetivo propuesto del 65%.
 
+![](https://s4.postimg.org/ucdo8wtv1/Cobertura_Ciclo4.png)
 
 ### Costos de Calidad:
 
