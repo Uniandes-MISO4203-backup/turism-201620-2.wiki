@@ -4,7 +4,20 @@
 
 ### Tamaño Aplicación (Líneas de Código):
 
+A la fecha de terminación del Ciclo 4, el tamaño de la aplicación es de 10691 lineas de código lógicas ejecutables.
 
+* A continuación se muestra un comparativo, en lineas de código, por tipos de archivos y por capa entre el Ciclo 3 y el Ciclo 2:
+
+|**Ciclo 3**||**Ciclo 4**||
+|-------|-------|-------|-------|
+|**Tipo**|**Líneas de código lógicas ejecutables (SLOC-L)**|**Tipo**|**Líneas de código lógicas ejecutables (SLOC-L)**|
+|Java (.java)|6739|Java (.java)|7615|
+|JavaScript (.js)|5367|JavaScript (.js)|2510|
+|HTML (.html)|114|HTML (.html)|156|
+|CSS (.css)|6420|CSS (.css)|410|
+|**Capa**|**Líneas de código lógicas ejecutables (SLOC-L)**|**Capa**|**Líneas de código lógicas ejecutables (SLOC-L)**|
+|Front-End|11901|Front-End|3076|
+|Servicios||Servicios|
 
 ### Porcentaje de Implementación:
 
