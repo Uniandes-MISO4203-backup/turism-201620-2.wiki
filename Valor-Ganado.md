@@ -1,3 +1,4 @@
 # Valor Ganado 
 Planeacion  
-![planeado](http://imgur.com/a/E6v1A)
+
+![](https://drive.google.com/open?id=0B0evLTsje1F7ZTJOenF3bHNaVnc)
