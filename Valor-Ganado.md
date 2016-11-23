@@ -9,7 +9,7 @@ Real
 ![](https://drive.google.com/open?id=0B0evLTsje1F7YmRmZ25vUGpOb00)
 
 
-Acumulado : 
+Acumulado
 
 ![](https://drive.google.com/open?id=0B0evLTsje1F7U01PVmRlekdWUFE)
 
